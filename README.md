@@ -18,18 +18,18 @@
 
 ---
 
-### 👨‍💻 About Me
+###  About Me
 
-I am a **Web Developer**, **Software Engineer**, and **Data Scientist** focused on building end-to-end digital products—from responsive web and mobile interfaces to scalable backend APIs and data-driven machine learning systems.
+I am a **Web Developer**, **Software Engineer**, and **Data Scientist** focused on building end-to-end digital products from responsive web and mobile interfaces to scalable backend APIs and data driven machine learning systems.
 
-- 🎓 **Education:** B.Sc. in Informatics Engineering (*Teknik Informatika*), **Universitas Mercu Buana** (`GPA: 3.82 / 4.00`)
-- 🏅 **Credentials:** BNSP Certified **Associate Data Scientist** · **Google AI Professional Certificate** · MSIB Batch 7 AI Alumni
-- ⚙️ **What I Build:** Full-stack web applications, cross-platform mobile systems, RESTful APIs, computer vision pipelines, and predictive analytics platforms
-- 🤝 **Open For:** Collaborations and roles in Software Engineering, Full-Stack Web Development, and Data Science
+-  **Education:** B.Sc. in Informatics Engineering (*Teknik Informatika*), **Universitas Mercu Buana** (`GPA: 3.82 / 4.00`)
+-  **Credentials:** BNSP Certified **Associate Data Scientist** · **Google AI Professional Certificate** · MSIB Batch 7 AI Alumni
+-  **What I Build:** Full-stack web applications, cross-platform mobile systems, RESTful APIs, computer vision pipelines, and predictive analytics platforms
+-  **Open For:** Collaborations and roles in Software Engineering, Full-Stack Web Development, and Data Science
 
 ---
 
-### 🚀 Featured Projects
+###  Featured Projects
 
 | Project | Domain | Tech Stack | Overview & Links |
 | :--- | :--- | :--- | :--- |
@@ -103,7 +103,7 @@ I am a **Web Developer**, **Software Engineer**, and **Data Scientist** focused 
 
 ---
 
-### 📊 GitHub Analytics
+###  GitHub Analytics
 
 <div align="center">
 

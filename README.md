@@ -1,122 +1,123 @@
-# 👋 Hi, I'm Rizqi Alif Permanaputra
-
 <div align="center">
 
-### 🚀 Data Scientist | 🤖 AI Engineer | 💡 Passionate about Data & Machine Learning
+# Hi there, I'm Rizqi Alif Permanaputra 👋
 
-*Transforming data into intelligent solutions through cutting-edge machine learning and data science*
+<a href="https://portofolio-rizqi-one.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Web+Developer+%7C+Software+Engineer+%7C+Data+Scientist;Building+Scalable+Full-Stack+%26+Mobile+Applications;Transforming+Data+into+Intelligent+ML+Solutions" alt="Typing SVG" />
+</a>
+
+<p>
+  <a href="https://portofolio-rizqi-one.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/rizqialifpermanaputra/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.instagram.com/rzqialf/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="mailto:rizqialif944@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=RizqiAlif09&color=0284C7&style=flat-square&label=Profile+Views" alt="Profile Views"/>
+</p>
 
 </div>
 
 ---
 
-## 📍 About Me
+### 👨‍💻 About Me
 
-Data Scientist and AI Engineer with a passion for leveraging machine learning and advanced analytics to solve real-world problems. I specialize in building intelligent systems, data pipelines, and predictive models that drive actionable insights. Currently focused on heart disease prediction models and exploring innovative applications of AI in healthcare. Committed to continuous learning and innovation in the rapidly evolving field of artificial intelligence.
+I am a **Web Developer**, **Software Engineer**, and **Data Scientist** focused on building end-to-end digital products—from responsive web and mobile interfaces to scalable backend APIs and data-driven machine learning systems.
 
----
-
-## 🎓 Education
-
-**Universitas Mercu Buana**
-- Field of Study: Computer Science (Ilmu Komputer)
-- Focus: Data Science & Artificial Intelligence
+- 🎓 **Education:** B.Sc. in Informatics Engineering (*Teknik Informatika*), **Universitas Mercu Buana** (`GPA: 3.82 / 4.00`)
+- 🏅 **Credentials:** BNSP Certified **Associate Data Scientist** · **Google AI Professional Certificate** · MSIB Batch 7 AI Alumni
+- ⚙️ **What I Build:** Full-stack web applications, cross-platform mobile systems, RESTful APIs, computer vision pipelines, and predictive analytics platforms
+- 🤝 **Open For:** Collaborations and roles in Software Engineering, Full-Stack Web Development, and Data Science
 
 ---
 
-## 💻 Tech Stack
+### 🚀 Featured Projects
 
-### Languages & Core
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-
-### Data Science & ML
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-
-### Web & Framework
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Design & Tools
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
+| Project | Domain | Tech Stack | Overview & Links |
+| :--- | :--- | :--- | :--- |
+| **AttendaCore** | `Mobile` · `Software Eng` | `Flutter` `NestJS` `React` `REST API` | Employee attendance system with GPS & geofencing validation, backend API, and HR web dashboard. <br/>[GitHub](https://github.com/RizqiAlif09/aplikasi-absen-kerja) · [Figma UI](https://www.figma.com/design/4NW0lJrawxVnDosTkdXe6M/Untitled?node-id=0-1&t=LHsPdbNyNHEpQPb8-1) |
+| **Landmark Lens** | `Web` · `Multimodal AI` | `Next.js` `TypeScript` `Gemini API` | Web app that identifies landmarks from photos, generates rich descriptions, and synthesizes multilingual audio narration. <br/>[Live Demo](https://landmark-lens-rizqi.vercel.app/) |
+| **Runway-TransJawa** | `AI` · `Computer Vision` | `Python` `YOLOv8-OBB` `ByteTrack` `FastAPI` | Real-time Trans-Java toll road traffic analytics for vehicle detection, tracking, speed, and density estimation. <br/>[GitHub](https://github.com/RizqiAlif09/runway-transjawa) |
+| **HEAL-M** | `Web` · `Data Science` | `Python` `Flask` `Scikit-learn` | Heart disease risk prediction web app evaluating 11 clinical parameters via Random Forest probability scoring. <br/>[Live Demo](https://projek-deteksi-penyakit-jantung.vercel.app/) |
+| **Advisor Recommender** | `Web` · `NLP & Data` | `Python` `Flask` `TF-IDF` `Gemini API` | Academic thesis supervisor ranking engine over 2,107+ publications with AI keyword expansion. <br/>[Live Demo](https://web-rekomendasi-dospem.vercel.app/) |
+| **Assalam Aqiqah** | `Web` · `Full-Stack` | `React.js` `Tailwind CSS` `WhatsApp API` | Responsive catering & aqiqah service platform featuring service catalogs and direct WhatsApp ordering. <br/>[Live Site](https://cengkarengassalamaqiqah.com/) |
+| **Red Chili Classification** | `Research` · `ML` | `Python` `SVM` `OpenCV` `GLCM` | Peer-reviewed study classifying red chili quality using RGB color, contour geometry, and texture features. <br/>[Publication](https://garuda.kemdiktisaintek.go.id/documents/detail/6306626) |
 
 ---
 
-## 📊 GitHub Statistics
+### 🛠️ Tech Stack
+
+<table>
+  <tr>
+    <td width="190"><b>Languages</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+      <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
+      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"/>
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
+      <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"/>
+      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Web & Mobile</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend & Databases</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS"/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Data Science & AI</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+      <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
+      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Tools & Design</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
+      <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma"/>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📊 GitHub Analytics
 
 <div align="center">
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=RizqiAlif09&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+<img height="175" src="https://github-stats-extended.vercel.app/api?username=RizqiAlif09&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+<img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=RizqiAlif09&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=RizqiAlif09&layout=compact&theme=tokyonight&hide_border=true)
+<br/>
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=RizqiAlif09&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=RizqiAlif09&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
 ---
 
-## 🎯 Current Focus
-
-- 🏥 Heart disease prediction model optimization and deployment
-- 🤖 Exploring advanced machine learning architectures
-- 📊 Building scalable data pipelines
-- 🚀 Deploying AI solutions in production environments
-
----
-
-## 🌟 Hobbies & Interests
-
-- 💻 **Coding** - Building innovative solutions and exploring new technologies
-- 🏸 **Badminton** - Staying active and maintaining a competitive spirit
-
----
-
-## 🌐 Socials
-
 <div align="center">
-
-| Platform | Link |
-|----------|------|
-| **LinkedIn** | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rizqialifpermanaputra/) |
-| **Instagram** | [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rzqialf/) |
-| **Portfolio** | [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portofolio-rizqi-one.vercel.app/) |
-| **Email** | [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rizqialif944@gmail.com) |
-
-</div>
-
----
-
-## 💬 Ask Me About
-
-- Machine Learning & Data Science
-- Heart disease prediction models
-- Flask web applications
-- AI & artificial intelligence concepts
-- Data analysis & visualization
-
----
-
-## 🎯 Let's Connect!
-
-I'm always open to collaborating on exciting data science and AI projects. Feel free to reach out through any of the channels above!
-
-<div align="center">
-
-⭐ *If you find my work interesting, don't forget to star my repositories!* ⭐
-
----
-
-[![Profile Views](https://komarev.com/ghpvc/?username=RizqiAlif09&color=blue&style=flat-square)](https://github.com/RizqiAlif09)
-
+  <sub>Always learning, building, and shipping — feel free to explore my repositories or reach out for collaboration.</sub>
 </div>
